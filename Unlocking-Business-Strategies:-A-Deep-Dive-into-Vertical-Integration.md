@@ -1,4 +1,4 @@
-Vertical integration refers to a strategy where a company expands its business operations into different steps on the same product path, such as manufacturing, distribution, or sales. The goal of [https://california-business-lawyer-corporate-lawyer.com/what-is-vertical-integration/](vertical integration) is to increase a company's control over its own value chain and also improve the coordination between the stages.
+Vertical integration refers to a strategy where a company expands its business operations into different steps on the same product path, such as manufacturing, distribution, or sales. The goal of [vertical integration](https://california-business-lawyer-corporate-lawyer.com/what-is-vertical-integration/) is to increase a company's control over its own value chain and also improve the coordination between the stages.
 
 There are three main types of vertical integration:
 
