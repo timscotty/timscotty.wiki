@@ -1,0 +1,13 @@
+A screening interview is common for every job seeker because it is often the first interview that they undertake to secure a particular job. It enables the interviewer to be able to decide whether the candidate is fit to continue in the hiring process or not as well as matching the candidate to the key requirements that are basic to the job. Here are some tips on [how to best structure a screening interview](https://brooktaube.org/introduction-to-screening-interviews/):
+
+One should write down a list of questions that are to be asked to screen the candidates beforehand. Be prepared with about 5-10 questions that are aimed at the candidate’s past experience, key competencies that a candidate should meet for the position advertised. For instance, “In what way are you skilled in X?” “Can you describe a situation where you applied Y skill?” Always pose questions that are objective and based on the applicant’s capacity to perform the job.
+
+Keep it short. It is a brief interviewing typically taking approximately 15 to 30 minutes. It is always important to keep the candidate engaged without compromising his or her time while at the same time this process should also help in the screening of the candidates. Do not start with the behavioral interviewing at this point- this will be done in the later steps.
+
+Let the candidate ask a few questions that he or she would like to ask the panel. Following your screening questions, allow the candidate to ask any questions regarding the position, your organization or about the next phase of the interview process for about ten to fifteen minutes. Pay attention to the extent to which they look for more information by posing relevant questions.
+
+Close on next steps. End the interview by expressing gratitude to the candidate and explain the steps that will be followed in the next phase of the recruiting process. Make it known to them that they meet the standard requirements and whether you would like to consider them for the next phase of the interview. If possible provide an expected timeline in relation to the plan.
+
+When you are done with the interview, take your time to follow up. After delivering the message, kindly send an email to the candidate expressing your gratitude for their time. If they are stagnated, let them know as early as possible, so that they can start looking for job in other companies.
+
+An effectively designed screening interview helps one to be a good filter of candidates to the other hiring levels. When deciding whether the applicant passes the first cut, stick to facts and keep the language direct, friendly and to the point. It also means that with time, you will be able to develop more proficiency in your ability to filter through candidates.
